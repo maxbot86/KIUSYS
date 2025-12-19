@@ -1,0 +1,8 @@
+version: '3'
+services:
+  ws_app:
+    build:
+      context: ./ws-app  # Ruta donde está tu Dockerfile y código Flask
+      dockerfile: Dockerfile
+    ports:
+      - "5006:5006"
